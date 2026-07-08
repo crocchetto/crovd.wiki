@@ -6,13 +6,13 @@ govd is an extremely lightweight telegram bot for downloading media from various
 
 ## what is crovd?
 
-a fork lmao
+crovd is a fork of govd with some fixes and more functionalities.
 
 ## communication
 
 - [official bot](https://t.me/govd_bot)
-- [support chat](https://t.me/govdsupport)
-- [issues](https://github.com/govdbot/govd/issues)
 - [crovd bot](https://t.me/crovd_bot)
+- [support chat for govd](https://t.me/govdsupport)
 - [support for crovd](https://t.me/amawolf)
-- [issues](https://github.com/crocchetto/crovd/issues)
+- [govd issues](https://github.com/govdbot/govd/issues)
+- [crovd issues](https://github.com/crocchetto/crovd/issues)
