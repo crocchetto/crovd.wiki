@@ -13,6 +13,7 @@ crovd is a fork of govd with some fixes and more functionalities:
 * twitter photos have fallback if orig is not found for some reason
 * animated GIF/APNG/WEBP are now converted to MP4
 * download directory now is automatically created without errors
+* if instagram responds with an empty url the extractor doesn't just stop
 
 ## communication
 
