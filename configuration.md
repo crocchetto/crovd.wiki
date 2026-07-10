@@ -1,4 +1,4 @@
-configuring the bot is extremeley easy thanks to the `private/config.yaml`, that allows you to customize the behavior of each extractor.
+configuring the bot is extremely easy thanks to the `private/config.yaml`, that allows you to customize the behavior of each extractor.
 > [!NOTE]
 > this configuration will override the global `.env` configuration. this is useful in case you want to set a global proxy and then override it for specific extractors.
 
@@ -27,6 +27,7 @@ reddit:
 | `impersonate` | `bool` | whether to impersonate chrome. useful for extractors that require specific browser fingerprints to work |
 | `disabled` | `bool` | set to `true` to disable the extractor |
 | `instance` | `[]string` | the instances to use for this extractor. useful for extractors that support multiple instances (e.g. [invidious for youtube](youtube-setup)) |
+| `backends` | `[]string` | the backends to use for extraction, tried in order until one succeeds. useful for extractors that support multiple backends (e.g. [youtube](youtube-setup)) |
 | `ignore_regex` | `[]string` | a list of regex patterns to ignore urls that match them. useful if you want to partially disable an extractor for specific urls |
 
 ## authentication

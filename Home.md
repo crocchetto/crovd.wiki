@@ -6,7 +6,13 @@ govd is an extremely lightweight telegram bot for downloading media from various
 
 ## what is crovd?
 
-crovd is a fork of govd with some fixes and more functionalities.
+crovd is a fork of govd with some fixes and more functionalities:
+* youtube extractor now supports yt-dlp too ([how to set it up](https://github.com/crocchetto/crovd/wiki/youtube-setup))
+* support for xiaohongshu/rednote, hoyolab, bluesky, bilibili
+* supports twitter original quality for photos
+* twitter photos have fallback if orig is not found for some reason
+* animated GIF/APNG/WEBP are now converted to MP4
+* download directory now is automatically created without errors
 
 ## communication
 
