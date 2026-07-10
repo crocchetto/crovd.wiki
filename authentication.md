@@ -14,6 +14,7 @@ extractors that **require** authentication:
 * tiktok __(only in some regions)__
 * xiaohongshu
 * bilibili (only for max quality on some videos)
+* youtube (only for age-restricted or otherwise gated videos)
 
 > [!CAUTION]
 > using cookies _may_ lead to account bans. we are not responsible for any bans or issues that may arise from using cookies. if you are using cookies, please make sure to use them responsibly and at your own risk.

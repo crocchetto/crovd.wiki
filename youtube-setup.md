@@ -71,10 +71,6 @@ you can find a list of public invidious instances at:
 
 for best results, consider running your own invidious instance. refer to the [official documentation](https://docs.invidious.io/installation/) for setup instructions.
 
-## cookies
-
-the yt-dlp backends can use youtube cookies to access age-restricted or otherwise gated videos. place your cookies file at `private/cookies/youtube.txt` and it will be used automatically.
-
 ## proxy
 
 the yt-dlp backends support the `proxy` and `disable_proxy` options, following the same precedence as the rest of the bot: a per-extractor `proxy` overrides the global `.env` proxy, and `disable_proxy` disables it entirely.
