@@ -33,7 +33,7 @@ using invidious as a backend for youtube extraction provides several advantages:
 
 ### why yt-dlp
 
-public invidious instances are increasingly protected by bot challenges, which can make them unreliable. the yt-dlp backends resolve this by extracting directly, handling the download-time protections youtube applies. `yt-dlp` keeps using the bot's downloader, while `yt-dlp-native` lets yt-dlp handle everything, which makes it the most robust choice.
+public invidious instances are increasingly protected by bot challenges, which can make them unreliable. the yt-dlp backends resolve this by extracting directly, handling the download-time protections youtube applies. `yt-dlp` keeps using the bot's downloader (very experimental), while `yt-dlp-native` lets yt-dlp handle everything, which makes it the most robust choice.
 
 the yt-dlp backends require `yt-dlp` to be available in the container (it is included in the provided docker images).
 
