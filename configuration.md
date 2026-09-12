@@ -24,7 +24,6 @@ reddit:
 | `proxy` | `string` | the http(s)/socks5 proxy to use for this extractor |
 | `download_proxy` | `string` | the http(s)/socks5 proxy to use for downloading media. if not set, the `proxy` option will be used |
 | `edge_proxy` | `string` | the edge proxy to use for this extractor. see the [edge proxy](edge-proxy) page for more information |
-| `impersonate` | `bool` | whether to impersonate chrome. useful for extractors that require specific browser fingerprints to work |
 | `impersonate` | `bool` | whether to impersonate chrome. useful for extractors that require specific browser fingerprints to work. some extractors (e.g. instagram, xiaohongshu) enable it by default, set to `false` to override |
 | `disabled` | `bool` | set to `true` to disable the extractor |
 | `instance` | `[]string` | the instances to use for this extractor. useful for extractors that support multiple instances (e.g. [invidious for youtube](youtube-setup)) |
