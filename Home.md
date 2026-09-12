@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/Vx8Psjn.png" width="450">
+<img alt="crovd" title="crovd" src="https://i.imgur.com/iy0VtWX.png" width="450">
 
 ## what is govd?
 
@@ -14,6 +14,9 @@ crovd is a fork of govd with some fixes and more functionalities:
 * animated GIF/APNG/WEBP are now converted to MP4
 * download directory now is automatically created without errors
 * if instagram responds with an empty url the extractor doesn't just stop
+* updated instagram api endpoints and 3rd backend key
+* added an option to set the impersonate as default for extractors that require it (xiaohongshu, instagram) 
+* updated action versions
 
 ## communication
 
