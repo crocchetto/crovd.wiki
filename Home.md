@@ -16,6 +16,12 @@ crovd is a fork of govd with some fixes and more functionalities:
 * updated instagram api endpoints and 3rd backend key
 * added an option to set the impersonate as default for extractors that require it (xiaohongshu, instagram) 
 * updated action versions
+* reddit extractor now supports redd.it short ids and u/ share links
+* reddit extractor has a vxreddit fallback
+* fix in m3u8 parser for reddit HLS stream videos
+* instagram extractor now has more fallback (gql, embed, polaris)
+* instagram stories work without cookies
+* no cookies for igram
 
 ## communication
 
