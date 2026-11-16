@@ -23,6 +23,8 @@ crovd is a fork of govd with some fixes and more functionalities:
 * instagram stories work without cookies
 * no cookies for igram
 * fixed extractor logs broken by % in urls
+* fixed soundcloud so it detects more than just mp3
+* added an option to resize jpeg thumbnails
 
 ## communication
 
