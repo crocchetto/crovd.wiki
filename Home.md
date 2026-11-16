@@ -22,6 +22,7 @@ crovd is a fork of govd with some fixes and more functionalities:
 * instagram extractor now has more fallback (gql, embed, polaris)
 * instagram stories work without cookies
 * no cookies for igram
+* fixed extractor logs broken by % in urls
 
 ## communication
 
