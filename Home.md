@@ -25,6 +25,8 @@ crovd is a fork of govd, up to date, with some fixes and more functionalities:
 * fixed extractor logs broken by % in urls
 * fixed soundcloud so it detects more than just mp3
 * added an option to resize jpeg thumbnails
+* added threads share link
+* fixed threads carousel order pick
 
 ## communication
 
