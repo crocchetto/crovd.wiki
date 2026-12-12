@@ -9,9 +9,8 @@ authentication works with cookies and it's extremely easy to setup:
 * [firefox extension](https://addons.mozilla.org/en-US/firefox/addon/get-cookies-txt-locally/)
 
 extractors that **require** authentication:
-* reddit
-* twitter
-* tiktok __(only in some regions)__
+* twitter (only for agre-restricted tweets)
+* instagram (only for age-restricted posts)
 * xiaohongshu
 * bilibili (only for max quality on some videos)
 * youtube (only for age-restricted or otherwise gated videos)

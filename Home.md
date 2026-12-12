@@ -14,19 +14,22 @@ crovd is a fork of govd, up to date, with some fixes and more functionalities:
 * download directory now is automatically created without errors
 * if instagram responds with an empty url the extractor doesn't just stop
 * updated instagram api endpoints and 3rd backend key
-* added an option to set the impersonate as default for extractors that require it (xiaohongshu, instagram) 
+* added an `impersonate` option to the config, useful for extractors that could require it
 * updated action versions
 * reddit extractor now supports redd.it short ids and u/ share links
-* reddit extractor has a vxreddit fallback
+* reddit extractor can work without cookies
 * fix in m3u8 parser for reddit HLS stream videos
 * instagram extractor now has more fallback (gql, embed, polaris)
 * instagram stories work without cookies
-* no cookies for igram
 * fixed extractor logs broken by % in urls
 * fixed soundcloud so it detects more than just mp3
 * added an option to resize jpeg thumbnails
 * added threads share link
 * fixed threads carousel order pick
+* instagram age-restricted posts work with cookies
+* cookies are sent to their site of origin, not elsewhere ( ͡• _•) 
+* twitter can work without cookies (age-restricted tweets still need them)
+* tiktok can work without cookies
 
 ## communication
 
