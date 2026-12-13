@@ -11,7 +11,6 @@ authentication works with cookies and it's extremely easy to setup:
 extractors that **require** authentication:
 * twitter (only for agre-restricted tweets)
 * instagram (only for age-restricted posts)
-* xiaohongshu
 * bilibili (only for max quality on some videos)
 * youtube (only for age-restricted or otherwise gated videos)
 

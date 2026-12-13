@@ -30,6 +30,8 @@ crovd is a fork of govd, up to date, with some fixes and more functionalities:
 * cookies are sent to their site of origin, not elsewhere ( ͡• _•) 
 * twitter can work without cookies (age-restricted tweets still need them)
 * tiktok can work without cookies
+* fixed a crash when multiple links load cookies at the same time
+* fixed instagram share links
 
 ## communication
 
