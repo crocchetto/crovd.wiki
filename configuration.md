@@ -24,11 +24,46 @@ reddit:
 | `proxy` | `string` | the http(s)/socks5 proxy to use for this extractor |
 | `download_proxy` | `string` | the http(s)/socks5 proxy to use for downloading media. if not set, the `proxy` option will be used |
 | `edge_proxy` | `string` | the edge proxy to use for this extractor. see the [edge proxy](edge-proxy) page for more information |
+| `disable_proxy` | `bool` | set to `true` to ignore the global `PROXY` for this extractor |
 | `impersonate` | `bool` | whether to impersonate chrome. useful for extractors that require specific browser fingerprints to work. some extractors could have it enabled by default, set to `false` to override |
 | `disabled` | `bool` | set to `true` to disable the extractor |
 | `instance` | `[]string` | the instances to use for this extractor. useful for extractors that support multiple instances (e.g. [invidious for youtube](youtube-setup)) |
 | `backends` | `[]string` | the backends to use for extraction, tried in order until one succeeds. useful for extractors that support multiple backends (e.g. [youtube](youtube-setup)) |
 | `ignore_regex` | `[]string` | a list of regex patterns to ignore urls that match them. useful if you want to partially disable an extractor for specific urls |
+
+## environment variables
+
+the `.env` file contains the global configuration. only `BOT_TOKEN` and the database variables are required, see [getting started](getting-started).
+
+| variable | default | description |
+|----------|---------|-------------|
+| `BOT_API_URL` | `https://api.telegram.org` | url of the telegram bot api, see [telegram bot api](telegram-bot-api) |
+| `CONCURRENT_UPDATES` | `50` | how many messages are handled at the same time, a negative number removes the limit |
+| `DOWNLOADS_DIR` | `downloads` | temporary folder for downloads, cleaned on startup and every 10 minutes |
+| `MAX_DURATION` | `1h` | maximum duration of a video (e.g. `1h`, `30m`, `15s`) |
+| `MAX_FILE_SIZE` | `50` / `2000` | maximum file size in MB. the default is 50 with the official bot api and 2000 with a local one |
+| `CACHING` | `true` | sends again media already sent, without downloading them |
+| `PROXY` | | global http(s)/socks5 proxy |
+| `WHITELIST` | | ids of the chats that can use the bot (group ids, or user ids for private chats and inline mode), admins are always included |
+| `ADMINS` | | ids of the users that can use the admin commands, see [usage](usage) |
+| `AUTOMATIC_LANGUAGE_DETECTION` | `true` | new chats use the telegram language of the user, if supported |
+| `CAPTIONS_HEADER` | see `.env.example` | html header of the captions. placeholders: `{{url}}`, `{{username}}` (the bot), `{{text}}` |
+| `CAPTIONS_DESCRIPTION` | see `.env.example` | html of the original description, `{{text}}` is cut at 600 characters |
+| `REPO_URL` | govd repo | link of the github button in `/start` |
+| `LOG_LEVEL` | `info` | can be: `debug`, `info`, `warn`, `error`, `dpanic`, `panic` or `fatal` the responses of the sites are also saved in `logs/` |
+| `METRICS_PORT` | | prometheus metrics, disabled if not set |
+| `PROFILER_PORT` | | go profiler, disabled if not set |
+
+default settings for new chats (existing chats keep their own, see [usage](usage)):
+
+| variable | default |
+|----------|---------|
+| `DEFAULT_LANGUAGE` | `en` |
+| `DEFAULT_ENABLE_CAPTIONS` | `true` |
+| `DEFAULT_ENABLE_SILENT` | `false` |
+| `DEFAULT_ENABLE_NSFW` | `false` |
+| `DEFAULT_MEDIA_ALBUM_LIMIT` | `10` (1–20) |
+| `DEFAULT_DELETE_LINKS` | `false` |
 
 ## authentication
 

@@ -1,5 +1,6 @@
 * [home](home)
 * [getting started](getting-started)
+* [usage](usage)
 * [configuration](configuration)
   * [edge proxy](edge-proxy)
   * [youtube setup](youtube-setup)

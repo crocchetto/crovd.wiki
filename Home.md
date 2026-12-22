@@ -32,6 +32,13 @@ crovd is a fork of govd, up to date, with some fixes and more functionalities:
 * tiktok can work without cookies
 * fixed a crash when multiple links load cookies at the same time
 * fixed instagram share links
+* max file size now works
+* better error when a file is too big for the instance
+* reddit galleries with gifs are now downloaded properly
+* fixed a crash on startup with a non english default language
+* fixed a crash on startup with an extractor with no options in the config
+* a broken download no longer crashes the whole bot
+* temporary files are always cleaned up
 
 ## communication
 
